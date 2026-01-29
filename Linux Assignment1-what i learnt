@@ -1,0 +1,29 @@
+Concepts Learned – Assignment 1
+
+Virtualization
+Virtualization is a technology that allows multiple operating systems to run on the same physical machine by creating virtual environments.
+
+Virtual Machine (VM)
+A virtual machine is a software-based computer that runs an operating system just like a physical computer. VirtualBox is used to create and manage virtual machines.
+
+VirtualBox
+VirtualBox is a free and open-source virtualization tool used to run different operating systems on a host machine.
+
+Ubuntu 22.04 LTS
+Ubuntu is a Linux-based operating system. The LTS (Long Term Support) version provides long-term updates and stability.
+
+ISO File
+An ISO file is a disk image used to install an operating system in a virtual machine.
+
+Linux Kernel Modules
+Kernel modules extend the functionality of the Linux kernel. VirtualBox requires kernel modules such as `vboxdrv` to function correctly.
+
+Secure Boot
+Secure Boot is a UEFI feature that prevents unsigned kernel modules from loading. This can affect virtualization software like VirtualBox.
+
+Git and GitHub
+Git is a version control system used to track changes in files. GitHub is a platform used to store and share Git repositories online.
+
+Command Line Usage
+Basic Linux terminal commands were used to install software, manage packages, and push files to GitHub.
+
