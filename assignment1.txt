@@ -9,4 +9,8 @@ Commands Used
 5. git checkout -b 26007_daniel_bwala_assignment1
 6. touch assignment1
 7. nano assignment1
+8. nano README.md
+9. git add .
+10. git commit -m "..."
+11. git push origin 26007_daniel_bwala_assignment1
 
