@@ -1,0 +1,12 @@
+COURSE: COSC 8312 – Linux Basic Commands
+Assignment 1
+
+Commands Used
+1. git clone https://github.com/Shalomdan24/Linux.git
+2. ls -a
+3. cd Linux/
+4. git branch
+5. git checkout -b 26007_daniel_bwala_assignment1
+6. touch assignment1
+7. nano assignment1
+
